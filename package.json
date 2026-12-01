@@ -101,7 +101,7 @@
     "eslint-config-expo": "~58.0.4",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.7",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "husky": "^9.1.7",
     "jest": "~30.5.2",
     "jest-expo": "~58.0.11",
